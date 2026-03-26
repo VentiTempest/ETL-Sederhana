@@ -1,0 +1,18 @@
+Cara Menjalankan proyek
+
+ Menjalankan Skrip ETL Pipeline
+ 1. Pastikan semua library yang dibutuhkan: requests, beautifulsoup4, pandas, dan psycopg2 sudah terpasang di lingkungan Python Anda. (dapat dilihat di requirements.txt)
+ 2. Buka terminal lalu jalankan perintah python main.py
+ 3. ETL Pipeline akan berjalan dengan sendirinya
+
+Menjalankan Unit Test
+ 1. Pastikan modul unittest tersedia
+ 2. Gunakan perintah berikut di terminal: python -m unittest discover tests
+ 3. Unit Test akan dijalankan
+
+Menjalankan Test Coverage
+ 1. Pastikan Anda telah menginstal package coverage
+ 2. Jalankan test dan lihat laporan cakupan kode dengan perintah:
+    coverage run -m unittest discover tests
+    coverage report -m
+ 3. Test Coverage akan berjalan
